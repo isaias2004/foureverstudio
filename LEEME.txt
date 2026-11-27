@@ -1,0 +1,18 @@
+FOUREVER STUDIO — sitio web inicial
+
+Estructura:
+- index.html
+- styles.css
+- main.js
+
+Antes de publicar:
+1. Abrí js/main.js.
+2. Reemplazá 54911XXXXXXXX por el número de WhatsApp del estudio, con código de país y sin +, espacios ni guiones.
+3. Revisá los textos y funcionalidades incluidas en cada servicio para que coincidan con lo que efectivamente vas a ofrecer.
+4. Abrí index.html en el navegador para probarlo.
+5. Para publicar, subí la carpeta completa a Netlify (Deploy manually) o conectá el repositorio.
+
+Notas:
+- No se publican precios porque todavía no fueron definidos.
+- Los servicios se describen como funcionalidades posibles y sujetas al alcance acordado.
+- Las fuentes tipográficas se cargan desde Google Fonts; si no hay conexión, se usan fuentes alternativas.
