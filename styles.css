@@ -286,3 +286,35 @@ h1 em, h2 em, h3 em { color: var(--olive); font-weight: 400; }
     align-items: flex-start;
   }
 }
+
+
+/* AJUSTE DE ANCHO - SECCIÓN PROYECTOS */
+
+.templates .container {
+  width: min(100% - 48px, 1120px);
+  margin-inline: auto;
+}
+
+.templates-grid {
+  max-width: 1080px;
+  margin-inline: auto;
+  gap: 42px;
+}
+
+.template-preview {
+  min-height: 390px;
+}
+
+@media (max-width: 760px) {
+  .templates .container {
+    width: calc(100% - 36px);
+  }
+
+  .templates-grid {
+    gap: 38px;
+  }
+
+  .template-preview {
+    min-height: 340px;
+  }
+}
