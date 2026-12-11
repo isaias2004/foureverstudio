@@ -1,6 +1,6 @@
 // CONFIGURACIÓN: reemplazá el número por el WhatsApp del estudio.
 // Formato internacional sin +, espacios ni guiones. Ejemplo Argentina: 54911XXXXXXXX
-const WHATSAPP_NUMBER = "54911XXXXXXXX";
+const WHATSAPP_NUMBER = "5491132753511";
 
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector(".main-nav");
