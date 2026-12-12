@@ -318,3 +318,59 @@ h1 em, h2 em, h3 em { color: var(--olive); font-weight: 400; }
     min-height: 340px;
   }
 }
+
+/* =================================
+   TERCER PROYECTO: NAVIDAD
+   Ajustes sin alterar el diseño original
+================================= */
+
+.navidad-preview {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(185, 154, 96, .22), transparent 35%),
+    linear-gradient(145deg, #28543c, #173d2b 60%, #10291e);
+  color: #f8f7f3;
+  position: relative;
+}
+
+.navidad-preview::after {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  border: 1px solid rgba(212, 189, 139, .4);
+  pointer-events: none;
+}
+
+.navidad-preview .template-number {
+  color: #d4bd8b;
+}
+
+.navidad-preview .template-preview-title {
+  font-family: var(--serif);
+  font-size: clamp(48px, 7vw, 82px);
+}
+
+.navidad-preview .template-preview-subtitle {
+  color: #e3d4b3;
+}
+
+/* Mantener las dos columnas originales y centrar la tercera */
+
+.templates-grid .template-card:nth-child(3) {
+  grid-column: 1 / -1;
+  width: calc(50% - 21px);
+  justify-self: center;
+}
+
+@media (max-width: 760px) {
+  .templates-grid .template-card:nth-child(3) {
+    grid-column: auto;
+    width: 100%;
+  }
+}
+
+/* Usar una tipografía que ya está cargada en el sitio */
+
+.template-preview-title,
+.template-info h3 {
+  font-family: var(--serif);
+}
